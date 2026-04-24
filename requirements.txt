@@ -1,0 +1,7 @@
+numpy
+sounddevice
+soundfile
+matplotlib
+torchaudio
+torch
+speechbrain
